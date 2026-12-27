@@ -1,0 +1,8 @@
+INFO Application started
+ERROR Database connection failed
+WARNING High memory usage
+Error Authentication failed
+INFO Server restarted
+error Network timeout
+ERROR Payment failed due to database error
+INFO Application recovered
